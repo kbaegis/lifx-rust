@@ -4,9 +4,20 @@ Rust implementation of the LIFX LAN protocol for controlling LIFX smart lights.
 
 ## Quick Start
 
-### Build
+### Installation
+
+**Build from source:**
 ```bash
 cargo build --release
+```
+
+**Install to system:**
+```bash
+# Install the CLI tool
+cargo install --path lifx-cli
+
+# Now you can use 'lifx' from anywhere
+lifx discover
 ```
 
 ### Firmware Effects (Matrix Devices)

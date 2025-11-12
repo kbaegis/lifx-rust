@@ -1,5 +1,6 @@
 [workspace]
 members = ["lifx-protocol", "lifx-cli"]
+default-members = ["lifx-cli"]
 resolver = "2"
 
 [workspace.package]
