@@ -1,0 +1,17 @@
+[package]
+name = "lifx-protocol"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "LIFX LAN protocol implementation in Rust"
+
+[dependencies]
+thiserror.workspace = true
+log.workspace = true
+byteorder = "1.5"
+
+[dev-dependencies]
+proptest = "1.4"
+env_logger = "0.11"

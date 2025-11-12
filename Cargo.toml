@@ -1,0 +1,15 @@
+[workspace]
+members = ["lifx-protocol", "lifx-cli"]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+authors = ["LIFX Synthetic Contributors"]
+license = "MIT"
+repository = "https://github.com/nulllabs/lifx-synthetic"
+
+[workspace.dependencies]
+# Shared dependencies across workspace
+thiserror = "1.0"
+log = "0.4"
